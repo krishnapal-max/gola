@@ -14,4 +14,4 @@ To remove music, delete that file.
 ## How to run
 Open `index.html` in Chrome/Firefox, or host the folder on GitHub Pages / Netlify.
 
-Based on the open-source LoveTree project by AJLoveChina (https://github.com/AJLoveChina/LoveTree).
+
